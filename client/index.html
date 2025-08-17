@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Notes Summarizer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>AI Notes Summarizer & Sharer</h1>
+
+      <section class="card">
+        <h2>1) Transcript</h2>
+        <input type="file" id="fileInput" accept=".txt" />
+        <textarea id="transcript" placeholder="Paste transcript here..."></textarea>
+      </section>
+
+      <section class="card">
+        <h2>2) Custom Instruction / Prompt</h2>
+        <input id="prompt" placeholder="e.g., Summarize into bullets, highlight action items with owners and deadlines." />
+        <button id="generateBtn">Generate Summary</button>
+      </section>
+
+      <section class="card">
+        <h2>3) Editable Summary</h2>
+        <textarea id="summary" placeholder="Your summary will appear here and can be edited..."></textarea>
+      </section>
+
+      <section class="card">
+        <h2>4) Share via Email</h2>
+        <input id="email" placeholder="recipient@example.com" />
+        <input id="subject" placeholder="Email subject (optional)" />
+        <button id="sendBtn">Send Summary</button>
+        <div id="status"></div>
+      </section>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
